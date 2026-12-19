@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ebac heat pump in your space - pump:chic - test drive a heat pump</title>
+<link rel="canonical" href="https://www.pumpchic.com/ar/ebac/">
+<link rel="icon" href="../../assets/img/99759_150977.png">
+<style>
+html,body{height:100%;margin:0}
+body{background:#efefef;color:#141212;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;flex-direction:column}
+h1{font-size:18px;font-weight:600;margin:0;padding:16px 20px 0;text-align:center}
+model-viewer{flex:1;width:100%;min-height:300px;background:#efefef;--poster-color:#efefef;--progress-bar-color:#0a5572}
+.ar-btn{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);background:#0a5572;color:#fff;border:0;border-radius:999px;padding:16px 34px;font:600 18px/1 inherit;font-family:inherit;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;white-space:nowrap}
+.ar-btn:active{background:#083f55}
+.note{margin:0;padding:10px 20px 18px;text-align:center;font-size:14px;color:#50555c}
+.desk{display:none;align-items:center;justify-content:center;gap:18px;padding:0 20px 22px;font-size:15px;color:#50555c}
+.desk img{width:132px;height:132px;background:#fff;border-radius:6px}
+.desk p{margin:0;max-width:19em}
+.no-ar .desk{display:flex}
+.no-ar .note{display:none}
+#fail{display:none;margin:0;padding:0 20px 14px;text-align:center;font-size:14px;color:#b3261e}
+</style>
+</head>
+<body>
+<h1>Ebac heat pump</h1>
+<model-viewer id="mv" src="../../assets/models/ebac.glb" ios-src="../../assets/models/ebac.usdz" alt="Ebac heat pump, a 3D model you can turn around" ar ar-modes="scene-viewer webxr quick-look" ar-scale="auto" camera-controls touch-action="pan-y" camera-orbit="-30deg 75deg auto" shadow-intensity="1" interaction-prompt="none">
+<button slot="ar-button" class="ar-btn" type="button">View in AR</button>
+</model-viewer>
+<p id="fail">AR could not start on this device. Try another phone or tablet, or a different browser.</p>
+<p class="note">Drag to turn the model. Tap View in AR to see it in your own space.</p>
+<div class="desk"><img src="../../assets/qr/ebac.png" width="132" height="132" alt="QR code for this page"><p>To see this in your own space, open this page on a smartphone or tablet. Scan the code with its camera.</p></div>
+<script type="module" src="../../assets/model-viewer.min.js"></script>
+<script type="module">
+const mv = document.getElementById('mv');
+customElements.whenDefined('model-viewer').then(() => {
+  mv.addEventListener('load', () => { if (!mv.canActivateAR) document.body.classList.add('no-ar'); });
+  mv.addEventListener('ar-status', e => { if (e.detail.status === 'failed') document.getElementById('fail').style.display = 'block'; });
+});
+</script>
+</body>
+</html>
