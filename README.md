@@ -12,7 +12,7 @@ The pump:chic website (pumpchic.com): test drive a heat pump. Plain static HTML,
 
 `/shop/` is drawn from Teemill's blank garment photos plus our artwork. Teemill takes payment, prints and delivers. (`/shirts/` forwards there.)
 
-**To switch on sales of the new designs**, paste the Teemill *Public Safe Key* (Teemill: Settings, API Settings) into `publicKey` in `assets/shop/config.js`. It is meant to be visible in a web page. The private key must never go in this repository. Without the key the new designs show "On sale soon"; the original shirts can be bought either way.
+**Sales of the new designs** use the Teemill *Public Safe Key* (Teemill: Settings, API Settings) set as `publicKey` in `assets/shop/config.js`. It is meant to be visible in a web page. The private key must never go in this repository. Without the key the new designs show "On sale soon"; the original shirts can be bought either way.
 
 - **Prices and designs:** edit `assets/shop/config.js`.
 - **New designs and make-your-own:** the browser sends the print file to Teemill's [custom product endpoint](https://teemill.com/api-docs/create-custom-product/), which replies with a page where the buyer picks a size and checks out.

@@ -3,7 +3,7 @@ window.PUMPCHIC_SHOP = {
   // Your Teemill "Public Safe Key" (Teemill: Settings > API Settings). Teemill designs this key
   // to be visible in a web page. Never put the private key here.
   // While this is empty the new designs show as "On sale soon" and can't be bought.
-  publicKey: '',
+  publicKey: 'pxe8TU20F9nCoWdTR190WIFhHwRurlRDbLu3kWKa',
 
   // Your own store address, not teemill.com: Teemill only answers other websites from here.
   store: 'https://pumpchic.teemill.com',
