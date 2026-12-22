@@ -1,0 +1,1325 @@
+{
+ "garments": [
+  {
+   "code": "RNA1",
+   "type": "Tee",
+   "cut": "Men’s",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.33346364347146207,
+    "y": 0.2399702823179792,
+    "w": 0.33307271305707586,
+    "h": 0.41901931649331353
+   },
+   "colours": [
+    {
+     "name": "Athletic Grey",
+     "img": "blanks/RNA1-athletic-grey.webp",
+     "hex": "#b7b7b7"
+    },
+    {
+     "name": "Navy Blue",
+     "img": "blanks/RNA1-navy-blue.webp",
+     "hex": "#1c2330"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNA1-black.webp",
+     "hex": "#191919"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNA1-white.webp",
+     "hex": "#f5f5f7"
+    },
+    {
+     "name": "Mustard",
+     "img": "blanks/RNA1-mustard.webp",
+     "hex": "#f2aa38"
+    },
+    {
+     "name": "Red",
+     "img": "blanks/RNA1-red.webp",
+     "hex": "#c73535"
+    },
+    {
+     "name": "Dark Grey",
+     "img": "blanks/RNA1-dark-grey.webp",
+     "hex": "#414a44"
+    },
+    {
+     "name": "Bright Blue",
+     "img": "blanks/RNA1-bright-blue.webp",
+     "hex": "#2878c8"
+    }
+   ]
+  },
+  {
+   "code": "RNB14",
+   "type": "Tee",
+   "cut": "Women’s",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.32447224394057855,
+    "y": 0.25,
+    "w": 0.3514464425332291,
+    "h": 0.4413075780089153
+   },
+   "colours": [
+    {
+     "name": "White",
+     "img": "blanks/RNB14-white.webp",
+     "hex": "#f4f4f4"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNB14-black.webp",
+     "hex": "#191919"
+    },
+    {
+     "name": "Navy Blue",
+     "img": "blanks/RNB14-navy-blue.webp",
+     "hex": "#1d2231"
+    },
+    {
+     "name": "Pastel Green",
+     "img": "blanks/RNB14-pastel-green.webp",
+     "hex": "#e4f4da"
+    },
+    {
+     "name": "Sky Blue",
+     "img": "blanks/RNB14-sky-blue.webp",
+     "hex": "#d2e2ec"
+    },
+    {
+     "name": "Stone Blue",
+     "img": "blanks/RNB14-stone-blue.webp",
+     "hex": "#758b96"
+    },
+    {
+     "name": "Mauve",
+     "img": "blanks/RNB14-mauve.webp",
+     "hex": "#bc9aa1"
+    },
+    {
+     "name": "Cherry",
+     "img": "blanks/RNB14-cherry.webp",
+     "hex": "#9b253a"
+    },
+    {
+     "name": "Mustard",
+     "img": "blanks/RNB14-mustard.webp",
+     "hex": "#f1a931"
+    },
+    {
+     "name": "Khaki",
+     "img": "blanks/RNB14-khaki.webp",
+     "hex": "#617344"
+    },
+    {
+     "name": "Pink",
+     "img": "blanks/RNB14-pink.webp",
+     "hex": "#f7eaec"
+    },
+    {
+     "name": "Athletic Grey",
+     "img": "blanks/RNB14-athletic-grey.webp",
+     "hex": "#b6b6b6"
+    }
+   ]
+  },
+  {
+   "code": "RNB27",
+   "type": "Boxy tee",
+   "cut": "",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.3346364347146208,
+    "y": 0.30200594353640414,
+    "w": 0.33424550430023453,
+    "h": 0.4201337295690936
+   },
+   "colours": [
+    {
+     "name": "White",
+     "img": "blanks/RNB27-white.webp",
+     "hex": "#f6f6f6"
+    },
+    {
+     "name": "Stone Blue",
+     "img": "blanks/RNB27-stone-blue.webp",
+     "hex": "#748c98"
+    },
+    {
+     "name": "Pastel Tie Dye",
+     "img": "blanks/RNB27-pastel-tie-dye.webp",
+     "hex": "#c4ecf0"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNB27-black.webp",
+     "hex": "#1a1a1a"
+    },
+    {
+     "name": "Athletic Grey",
+     "img": "blanks/RNB27-athletic-grey.webp",
+     "hex": "#b5b5b5"
+    },
+    {
+     "name": "Pastel Green",
+     "img": "blanks/RNB27-pastel-green.webp",
+     "hex": "#e4f4da"
+    },
+    {
+     "name": "Sky Blue",
+     "img": "blanks/RNB27-sky-blue.webp",
+     "hex": "#d3e3ee"
+    }
+   ]
+  },
+  {
+   "code": "RNA7",
+   "type": "Hoodie",
+   "cut": "Men’s",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.3612197028928851,
+    "y": 0.2867756315007429,
+    "w": 0.27834245504300237,
+    "h": 0.34992570579494797
+   },
+   "colours": [
+    {
+     "name": "Light Heather",
+     "img": "blanks/RNA7-light-heather.webp",
+     "hex": "#adadad"
+    },
+    {
+     "name": "Navy",
+     "img": "blanks/RNA7-navy.webp",
+     "hex": "#2e3f4b"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNA7-black.webp",
+     "hex": "#171717"
+    },
+    {
+     "name": "Stone Blue",
+     "img": "blanks/RNA7-stone-blue.webp",
+     "hex": "#728893"
+    },
+    {
+     "name": "Rust",
+     "img": "blanks/RNA7-rust.webp",
+     "hex": "#b14a3a"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNA7-white.webp",
+     "hex": "#e9eaea"
+    }
+   ]
+  },
+  {
+   "code": "RNB13",
+   "type": "Hoodie",
+   "cut": "Women’s",
+   "size": [
+    720,
+    758
+   ],
+   "area": {
+    "x": 0.33541829554339325,
+    "y": 0.3150074294205052,
+    "w": 0.3295543393275997,
+    "h": 0.41419019316493316
+   },
+   "colours": [
+    {
+     "name": "Navy Blue",
+     "img": "blanks/RNB13-navy-blue.webp",
+     "hex": "#2e3c47"
+    },
+    {
+     "name": "Stone Blue",
+     "img": "blanks/RNB13-stone-blue.webp",
+     "hex": "#778b96"
+    },
+    {
+     "name": "Mauve",
+     "img": "blanks/RNB13-mauve.webp",
+     "hex": "#bc9ba4"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNB13-black.webp",
+     "hex": "#1a1a1a"
+    },
+    {
+     "name": "Light Heather",
+     "img": "blanks/RNB13-light-heather.webp",
+     "hex": "#a1a3a4"
+    }
+   ]
+  },
+  {
+   "code": "RNA4",
+   "type": "Sweatshirt",
+   "cut": "Men’s",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.3498827208756841,
+    "y": 0.2362555720653789,
+    "w": 0.30023455824863177,
+    "h": 0.37667161961367013
+   },
+   "colours": [
+    {
+     "name": "Navy Blue",
+     "img": "blanks/RNA4-navy-blue.webp",
+     "hex": "#2f404c"
+    },
+    {
+     "name": "Light Heather",
+     "img": "blanks/RNA4-light-heather.webp",
+     "hex": "#b4b4b4"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNA4-black.webp",
+     "hex": "#181818"
+    },
+    {
+     "name": "Sand",
+     "img": "blanks/RNA4-sand.webp",
+     "hex": "#be9d78"
+    },
+    {
+     "name": "Brown",
+     "img": "blanks/RNA4-brown.webp",
+     "hex": "#906329"
+    },
+    {
+     "name": "Khaki",
+     "img": "blanks/RNA4-khaki.webp",
+     "hex": "#637347"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNA4-white.webp",
+     "hex": "#f3f3f3"
+    }
+   ]
+  },
+  {
+   "code": "RNB18",
+   "type": "Sweatshirt",
+   "cut": "Women’s",
+   "size": [
+    720,
+    758
+   ],
+   "area": {
+    "x": 0.35731039874902265,
+    "y": 0.23811292719167904,
+    "w": 0.28498827208756844,
+    "h": 0.3584695393759287
+   },
+   "colours": [
+    {
+     "name": "Mauve",
+     "img": "blanks/RNB18-mauve.webp",
+     "hex": "#c0a1a7"
+    },
+    {
+     "name": "Navy Blue",
+     "img": "blanks/RNB18-navy-blue.webp",
+     "hex": "#2d3f4d"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNB18-white.webp",
+     "hex": "#f3f3f3"
+    },
+    {
+     "name": "Light Heather",
+     "img": "blanks/RNB18-light-heather.webp",
+     "hex": "#bab9ba"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNB18-black.webp",
+     "hex": "#171717"
+    }
+   ]
+  },
+  {
+   "code": "RNA26",
+   "type": "Long sleeve",
+   "cut": "Men’s",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.3326817826426896,
+    "y": 0.21508172362555722,
+    "w": 0.3326817826426896,
+    "h": 0.4182763744427935
+   },
+   "colours": [
+    {
+     "name": "Athletic Grey",
+     "img": "blanks/RNA26-athletic-grey.webp",
+     "hex": "#b9b9b9"
+    },
+    {
+     "name": "Navy Blue",
+     "img": "blanks/RNA26-navy-blue.webp",
+     "hex": "#1a1f2d"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNA26-white.webp",
+     "hex": "#f5f5f5"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNA26-black.webp",
+     "hex": "#191919"
+    },
+    {
+     "name": "Denim Blue",
+     "img": "blanks/RNA26-denim-blue.webp",
+     "hex": "#1f3640"
+    }
+   ]
+  },
+  {
+   "code": "RNB22",
+   "type": "Long sleeve",
+   "cut": "Women’s",
+   "size": [
+    720,
+    758
+   ],
+   "area": {
+    "x": 0.3299452697419859,
+    "y": 0.23662704309063892,
+    "w": 0.3408913213448006,
+    "h": 0.42867756315007427
+   },
+   "colours": [
+    {
+     "name": "Stone Blue",
+     "img": "blanks/RNB22-stone-blue.webp",
+     "hex": "#778b96"
+    },
+    {
+     "name": "Rust",
+     "img": "blanks/RNB22-rust.webp",
+     "hex": "#b14a3a"
+    },
+    {
+     "name": "Navy Blue",
+     "img": "blanks/RNB22-navy-blue.webp",
+     "hex": "#1c2232"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNB22-white.webp",
+     "hex": "#f5f5f5"
+    },
+    {
+     "name": "Khaki",
+     "img": "blanks/RNB22-khaki.webp",
+     "hex": "#617143"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNB22-black.webp",
+     "hex": "#1b1b1b"
+    }
+   ]
+  },
+  {
+   "code": "RNB3",
+   "type": "Vest",
+   "cut": "",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.3279906176700547,
+    "y": 0.3465824665676077,
+    "w": 0.3455824863174355,
+    "h": 0.4346210995542348
+   },
+   "colours": [
+    {
+     "name": "Black",
+     "img": "blanks/RNB3-black.webp",
+     "hex": "#1a1a1a"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNB3-white.webp",
+     "hex": "#f6f6f6"
+    }
+   ]
+  },
+  {
+   "code": "RNC1",
+   "type": "Kids’ tee",
+   "cut": "",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.35379202501954654,
+    "y": 0.29160475482912335,
+    "w": 0.2928068803752932,
+    "h": 0.3684992570579495
+   },
+   "colours": [
+    {
+     "name": "Mauve",
+     "img": "blanks/RNC1-mauve.webp",
+     "hex": "#be9da4"
+    },
+    {
+     "name": "Pink",
+     "img": "blanks/RNC1-pink.webp",
+     "hex": "#f6e6e9"
+    },
+    {
+     "name": "Mustard",
+     "img": "blanks/RNC1-mustard.webp",
+     "hex": "#f2aa2d"
+    },
+    {
+     "name": "Denim Blue",
+     "img": "blanks/RNC1-denim-blue.webp",
+     "hex": "#1f3844"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNC1-black.webp",
+     "hex": "#1a1a1a"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNC1-white.webp",
+     "hex": "#f5f5f5"
+    },
+    {
+     "name": "Bright Blue",
+     "img": "blanks/RNC1-bright-blue.webp",
+     "hex": "#2679c4"
+    }
+   ]
+  },
+  {
+   "code": "RNT1",
+   "type": "Tote bag",
+   "cut": "",
+   "size": [
+    720,
+    720
+   ],
+   "area": {
+    "x": 0.364347146207975,
+    "y": 0.4580237741456166,
+    "w": 0.2716966379984363,
+    "h": 0.34175334323922735
+   },
+   "colours": [
+    {
+     "name": "Natural",
+     "img": "blanks/RNT1-natural.webp",
+     "hex": "#f0e5d7"
+    },
+    {
+     "name": "White",
+     "img": "blanks/RNT1-white.webp",
+     "hex": "#f5f5f5"
+    },
+    {
+     "name": "Black",
+     "img": "blanks/RNT1-black.webp",
+     "hex": "#1b1b1b"
+    }
+   ]
+  },
+  {
+   "code": "RNK25",
+   "type": "Mug",
+   "cut": "",
+   "size": [
+    720,
+    758
+   ],
+   "area": {
+    "x": 0.06411258795934324,
+    "y": 0.34992570579494797,
+    "w": 0.7380766223612197,
+    "h": 0.30349182763744426
+   },
+   "colours": [
+    {
+     "name": "White",
+     "img": "blanks/RNK25-white.webp",
+     "hex": "#efefef"
+    }
+   ]
+  }
+ ],
+ "originals": [
+  {
+   "name": "Deco",
+   "products": [
+    {
+     "slug": "deco-chic-womens",
+     "cut": "Women’s",
+     "price": 25,
+     "spec": "Certified organic cotton scoop neck top, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/deco-chic-womens.webp",
+     "colours": [
+      {
+       "name": "Denim Blue",
+       "hex": "#1f424b",
+       "img": "originals/deco-chic-womens-denim-blue.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "deco-chic-mens",
+     "cut": "Men’s",
+     "price": 25,
+     "spec": "Certified organic cotton t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/deco-chic-mens.webp",
+     "colours": [
+      {
+       "name": "Denim Blue",
+       "hex": "#223641",
+       "img": "originals/deco-chic-mens-denim-blue.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Red Wine",
+       "hex": "#6C2F36",
+       "img": "originals/deco-chic-mens-red-wine.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      },
+      {
+       "name": "Dark Grey",
+       "hex": "#555555",
+       "img": "originals/deco-chic-mens-dark-grey.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brooks",
+   "products": [
+    {
+     "slug": "brooks",
+     "cut": "Men’s",
+     "price": 20,
+     "spec": "Certified organic cotton t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/brooks.webp",
+     "colours": [
+      {
+       "name": "White",
+       "hex": "#ffffff",
+       "img": "originals/brooks-white.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Pink",
+       "hex": "#FBE8EE",
+       "img": "originals/brooks-pink.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      },
+      {
+       "name": "Sky Blue",
+       "hex": "#d6e4ed",
+       "img": "originals/brooks-sky-blue.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "brooks-womens",
+     "cut": "Women’s",
+     "price": 20,
+     "spec": "Certified organic cotton relaxed fit t-shirt, 155 gsm. Features side split and rolled sleeves. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Material made in a renewable energy-powered factory, audited for a wide range of social and sustainability criteria. Made to be remade - scan the QR code in the care label to send it back when worn out.",
+     "photo": "originals/brooks-womens.webp",
+     "colours": [
+      {
+       "name": "White",
+       "hex": "#ffffff",
+       "img": "originals/brooks-womens-white.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18",
+        "20",
+        "22",
+        "24"
+       ]
+      },
+      {
+       "name": "Mauve",
+       "hex": "#d1b7c1",
+       "img": "originals/brooks-womens-mauve.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bullseye",
+   "products": [
+    {
+     "slug": "bullseye-heat-pump-chic-mens",
+     "cut": "Men’s",
+     "price": 20,
+     "spec": "Certified organic cotton t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/bullseye-heat-pump-chic-mens.webp",
+     "colours": [
+      {
+       "name": "Sand",
+       "hex": "#d2b48c",
+       "img": "originals/bullseye-heat-pump-chic-mens-sand.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      },
+      {
+       "name": "Pink",
+       "hex": "#FBE8EE",
+       "img": "originals/bullseye-heat-pump-chic-mens-pink.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      },
+      {
+       "name": "Athletic Grey",
+       "hex": "#B3B3B3",
+       "img": "originals/bullseye-heat-pump-chic-mens-athletic-grey.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "bullseye-heat-pump-chic-womens-crew",
+     "cut": "Women’s",
+     "price": 20,
+     "spec": "Certified organic cotton top, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/bullseye-heat-pump-chic-womens-crew.webp",
+     "colours": [
+      {
+       "name": "Stone Blue",
+       "hex": "#99b0be",
+       "img": "originals/bullseye-heat-pump-chic-womens-crew-stone-blue.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      },
+      {
+       "name": "Mauve",
+       "hex": "#d1b7c1",
+       "img": "originals/bullseye-heat-pump-chic-womens-crew-mauve.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      },
+      {
+       "name": "Mustard",
+       "hex": "#e2b03e",
+       "img": "originals/bullseye-heat-pump-chic-womens-crew-mustard.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Handwritten",
+   "products": [
+    {
+     "slug": "handwritten-white-heat-pump-chic-mens",
+     "cut": "Men’s",
+     "price": 20,
+     "spec": "Certified organic cotton t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/handwritten-white-heat-pump-chic-mens.webp",
+     "colours": [
+      {
+       "name": "Rust",
+       "hex": "#b74d3b",
+       "img": "originals/handwritten-white-heat-pump-chic-mens-rust.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      },
+      {
+       "name": "Denim Blue",
+       "hex": "#223641",
+       "img": "originals/handwritten-white-heat-pump-chic-mens-denim-blue.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Moss Green",
+       "hex": "#6A6A2F",
+       "img": "originals/handwritten-white-heat-pump-chic-mens-moss-green.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "handwritten-white-heat-pump-chic-womens",
+     "cut": "Women’s",
+     "price": 20,
+     "spec": "Certified organic cotton top, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/handwritten-white-heat-pump-chic-womens.webp",
+     "colours": [
+      {
+       "name": "Stone Blue",
+       "hex": "#99b0be",
+       "img": "originals/handwritten-white-heat-pump-chic-womens-stone-blue.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Handwritten, in gradient",
+   "products": [
+    {
+     "slug": "handwritten-gradient-heat-pump-chic-mens",
+     "cut": "Men’s",
+     "price": 20,
+     "spec": "Certified organic cotton t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/handwritten-gradient-heat-pump-chic-mens.webp",
+     "colours": [
+      {
+       "name": "White",
+       "hex": "#ffffff",
+       "img": "originals/handwritten-gradient-heat-pump-chic-mens-white.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Black",
+       "hex": "#000000",
+       "img": "originals/handwritten-gradient-heat-pump-chic-mens-black.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Dark Grey",
+       "hex": "#555555",
+       "img": "originals/handwritten-gradient-heat-pump-chic-mens-dark-grey.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "handwritten-gradient-heat-pump-chic-womens",
+     "cut": "Women’s",
+     "price": 20,
+     "spec": "Certified organic cotton scoop neck top, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/handwritten-gradient-heat-pump-chic-womens.webp",
+     "colours": [
+      {
+       "name": "White",
+       "hex": "#ffffff",
+       "img": "originals/handwritten-gradient-heat-pump-chic-womens-white.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      },
+      {
+       "name": "Athletic Grey",
+       "hex": "#dadada",
+       "img": "originals/handwritten-gradient-heat-pump-chic-womens-athletic-grey.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      },
+      {
+       "name": "Black",
+       "hex": "#000000",
+       "img": "originals/handwritten-gradient-heat-pump-chic-womens-black.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spectrum",
+   "products": [
+    {
+     "slug": "spectrum-pump",
+     "cut": "Men’s",
+     "price": 20,
+     "spec": "Certified organic cotton t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/spectrum-pump.webp",
+     "colours": [
+      {
+       "name": "Denim Blue",
+       "hex": "#223641",
+       "img": "originals/spectrum-pump-denim-blue.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Red Wine",
+       "hex": "#6C2F36",
+       "img": "originals/spectrum-pump-red-wine.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "spectrum-pump-womens",
+     "cut": "Women’s",
+     "price": 20,
+     "spec": "Certified organic cotton scoop neck top, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/spectrum-pump-womens.webp",
+     "colours": [
+      {
+       "name": "Denim Blue",
+       "hex": "#1f424b",
+       "img": "originals/spectrum-pump-womens-denim-blue.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sketchy, after dark",
+   "products": [
+    {
+     "slug": "sketchy-mens-dark",
+     "cut": "Men’s",
+     "price": 20,
+     "spec": "Certified organic cotton t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/sketchy-mens-dark.webp",
+     "colours": [
+      {
+       "name": "Denim Blue",
+       "hex": "#223641",
+       "img": "originals/sketchy-mens-dark-denim-blue.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Red Wine",
+       "hex": "#6C2F36",
+       "img": "originals/sketchy-mens-dark-red-wine.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      },
+      {
+       "name": "Dark Grey",
+       "hex": "#555555",
+       "img": "originals/sketchy-mens-dark-dark-grey.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "sketchy-womens-dark",
+     "cut": "Women’s",
+     "price": 20,
+     "spec": "Certified organic cotton scoop neck top, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/sketchy-womens-dark.webp",
+     "colours": [
+      {
+       "name": "Denim Blue",
+       "hex": "#1f424b",
+       "img": "originals/sketchy-womens-dark-denim-blue.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sketchy",
+   "products": [
+    {
+     "slug": "next",
+     "cut": "Men’s",
+     "price": 20,
+     "spec": "Certified organic cotton t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": "originals/next.webp",
+     "colours": [
+      {
+       "name": "White",
+       "hex": "#ffffff",
+       "img": "originals/next-white.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Athletic Grey",
+       "hex": "#B3B3B3",
+       "img": "originals/next-athletic-grey.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "XXXXXL"
+       ]
+      },
+      {
+       "name": "Sand",
+       "hex": "#d2b48c",
+       "img": "originals/next-sand.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "sketchy-womens",
+     "cut": "Women’s",
+     "price": 20,
+     "spec": "Certified organic cotton relaxed fit t-shirt, 155 gsm. Features side split and rolled sleeves. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Material made in a renewable energy-powered factory, audited for a wide range of social and sustainability criteria. Made to be remade - scan the QR code in the care label to send it back when worn out.",
+     "photo": "originals/sketchy-womens.webp",
+     "colours": [
+      {
+       "name": "White",
+       "hex": "#ffffff",
+       "img": "originals/sketchy-womens-white.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18",
+        "20",
+        "22",
+        "24"
+       ]
+      },
+      {
+       "name": "Mauve",
+       "hex": "#d1b7c1",
+       "img": "originals/sketchy-womens-mauve.webp",
+       "sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Save a snowman",
+   "products": [
+    {
+     "slug": "save-a-snowman",
+     "cut": "",
+     "price": 21,
+     "spec": "Certified organic cotton long sleeve t-shirt, midweight 155 gsm. Wash cool, hang dry. GM-free. Not tested on animals. Does not contain animal-derived products. Made in factories audited for a wide range of social and sustainability criteria.",
+     "photo": null,
+     "colours": [
+      {
+       "name": "Evergreen",
+       "hex": "#23312d",
+       "img": "originals/save-a-snowman-evergreen.webp",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
