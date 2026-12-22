@@ -28,10 +28,10 @@ function rosace(cx, cy, r0, r1, n, sweep, w, fill) {
 
 const designs = {
   // Heat pump, in French, set like a fashion title.
-  'pompe': { w: 1000, h: 190, draw: ({ ink }) => `<text x="500" y="128" text-anchor="middle" font-family="Bodoni Moda" font-style="italic" font-weight="500" font-size="138" textLength="980" fill="${ink}">pompe à chaleur</text>` },
+  'pompe': { w: 1000, h: 190, draw: ({ ink }) => `<text x="500" y="128" text-anchor="middle" font-family="Bodoni Moda" font-style="italic" font-weight="500" font-size="138" textLength="950" fill="${ink}">pompe à chaleur</text>` },
 
   // The flow temperature, treated like a perfume number.
-  'trente-cinq': { w: 1000, h: 660, draw: ({ ink }) => `<text x="428" y="634" text-anchor="middle" font-family="Bodoni Moda" font-weight="500" font-size="800" letter-spacing="-40" fill="${ink}">35</text><circle cx="918" cy="112" r="66" fill="none" stroke="${ink}" stroke-width="15"/>` },
+  'trente-cinq': { w: 1000, h: 680, draw: ({ ink }) => `<text x="428" y="652" text-anchor="middle" font-family="Bodoni Moda" font-weight="500" font-size="800" letter-spacing="-40" fill="${ink}">35</text><circle cx="918" cy="130" r="66" fill="none" stroke="${ink}" stroke-width="15"/>` },
 
   'rosace': { w: 1000, h: 1000, draw: ({ ink }) => rosace(500, 500, 92, 490, 54, 1.75, 11, ink) },
 
