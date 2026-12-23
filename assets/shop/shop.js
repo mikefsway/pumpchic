@@ -21,21 +21,30 @@
     return wanted || list[cfg.designs.indexOf(d) % list.length];
   };
 
+  const blurb = (d, g) => d.line + (g.type === 'Mug' ? ' Printed on both sides.' : '');
+
   // ---- mock-ups ----
   // Teemill gives each print area as fractions of the garment photo.
   function place(d, g) {
-    const [W, H] = g.size, a = g.area, areaRatio = (a.w * W) / (a.h * H), wide = areaRatio > 1; // wide: the mug
-    const w = wide ? Math.min(.62, d.ratio / areaRatio * .94) : Math.min(d.scale, d.ratio / areaRatio);
+    const [W, H] = g.size, a = g.area, areaRatio = (a.w * W) / (a.h * H);
+    if (areaRatio > 1) { // the mug: its print area wraps round to the handle on both sides, so the design goes on twice
+      const w = Math.min(d.scale * .45, d.ratio / areaRatio * .8), h = w * areaRatio / d.ratio;
+      return { xs: [.23 - w / 2, .77 - w / 2], y: (1 - h) / 2, w };
+    }
+    const w = Math.min(d.scale, d.ratio / areaRatio);
     const h = w * areaRatio / d.ratio; // height, as a share of the print area
-    return { x: (1 - w) / 2, y: wide ? (1 - h) / 2 : Math.min(cfg.drop[g.code] || .02, 1 - h), w };
+    return { xs: [(1 - w) / 2], y: Math.min(cfg.drop[g.code] || .02, 1 - h), w };
   }
   // One-ink designs are stored as a black shape and coloured here; the rest are finished pictures.
   const ink = (d, c) => (d.on[c.name][0] === '#' ? d.on[c.name] : null);
   const artFile = (d, c) => `${base}art/${d.id}${ink(d, c) ? '' : '-' + d.on[c.name]}`;
   function mock(d, g, c, eager) {
+    const alt = esc(`${d.name} on a ${c.name.toLowerCase()} ${label(g).toLowerCase()}`), lazy = eager ? '' : ' loading="lazy"';
+    // Teemill's mug picture is unrolled flat, so mugs have their own pictures (tools/shop/build-mugs.js).
+    if (g.type === 'Mug') return `<span class="mock"><img src="${base}mugs/${d.id}.webp" width="720" height="758" alt="${alt}"${lazy}></span>`;
     const p = place(d, g), a = g.area, tint = ink(d, c), art = artFile(d, c) + '.webp';
-    const at = `left:${(a.x + a.w * p.x) * 100}%;top:${(a.y + a.h * p.y) * 100}%;width:${a.w * p.w * 100}%;aspect-ratio:${d.ratio}`;
-    return `<span class="mock"><img src="${base + c.img}" width="${g.size[0]}" height="${g.size[1]}" alt="${esc(`${d.name} on a ${c.name.toLowerCase()} ${label(g).toLowerCase()}`)}"${eager ? '' : ' loading="lazy"'}>
+    const at = `left:${(a.x + a.w * p.xs[0]) * 100}%;top:${(a.y + a.h * p.y) * 100}%;width:${a.w * p.w * 100}%;aspect-ratio:${d.ratio}`;
+    return `<span class="mock"><img src="${base + c.img}" width="${g.size[0]}" height="${g.size[1]}" alt="${alt}"${lazy}>
       <span class="art" style="${at};${tint ? `background:${tint};-webkit-mask-image:url(${art});mask-image:url(${art})` : `background-image:url(${art})`}"></span></span>`;
   }
 
@@ -67,7 +76,7 @@
   }
   const designPrint = (d, g, c) => printFile(g, async (ctx, W, H) => {
     const p = place(d, g), img = await loadImage(artFile(d, c) + '.png');
-    ctx.drawImage(img, p.x * W, p.y * H, p.w * W, p.w * W * img.height / img.width);
+    for (const x of p.xs) ctx.drawImage(img, x * W, p.y * H, p.w * W, p.w * W * img.height / img.width);
     if (ink(d, c)) { ctx.globalCompositeOperation = 'source-in'; ctx.fillStyle = ink(d, c); ctx.fillRect(0, 0, W, H); }
   });
 
@@ -142,7 +151,7 @@
   function drawDesign() {
     const { d, g, c } = state;
     stage.innerHTML = mock(d, g, c, true);
-    redraw(opts, `<h2 id="p-name">${esc(d.name)}</h2><p>${esc(d.line)}</p><p class="now">${price(g)}</p>
+    redraw(opts, `<h2 id="p-name">${esc(d.name)}</h2><p>${esc(blurb(d, g))}</p><p class="now">${price(g)}</p>
       ${garmentChips('p-garment', garmentsFor(d), g.code)}${swatches('p-colour', coloursFor(d, g), c.name)}${buyButton(g)}`);
     history.replaceState(null, '', '#' + [d.id, g.code, c.name].map(encodeURIComponent).join('/'));
   }
@@ -200,7 +209,7 @@
   opts.addEventListener('click', e => {
     if (!e.target.matches('[data-buy]')) return;
     const { d, g, c } = state;
-    buy(e.target, { key: [d.id, g.code, c.name].join('/'), name: `${d.name} ${label(g).toLowerCase()}`, description: d.line, g, c, print: () => designPrint(d, g, c) });
+    buy(e.target, { key: [d.id, g.code, c.name].join('/'), name: `${d.name} ${label(g).toLowerCase()}`, description: blurb(d, g), g, c, print: () => designPrint(d, g, c) });
   });
   dialog.addEventListener('click', e => { if (e.target === dialog || e.target.closest('.close')) dialog.close(); });
   dialog.addEventListener('close', () => { state = null; history.replaceState(null, '', location.pathname + location.search); });
