@@ -54,7 +54,7 @@
   }
 
   // ---- buying ----
-  const buyButton = g => (cfg.publicKey ? `<button class="btn" type="button" data-buy>Buy it, ${price(g)}</button><p class="buy-note" role="status">Choose your size and check out on our Teemill store.</p>`
+  const buyButton = g => (cfg.publicKey ? `<button class="btn" type="button" data-buy>Buy it, ${price(g)}</button><p class="buy-note" role="status">You’ll choose a size and pay on our Teemill store.</p>`
     : '<button class="btn" type="button" data-buy aria-disabled="true">On sale soon</button><p class="buy-note" role="status"></p>');
 
   const loadImage = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error('Artwork did not load')); i.src = src; });
@@ -98,13 +98,13 @@
     try {
       const url = await createProduct(order);
       if (tab) { tab.opener = null; tab.location.href = url; } else location.href = url;
-      note.innerHTML = `Opened in our Teemill store. <a href="${esc(url)}" target="_blank" rel="noopener">Open it again</a>`;
+      note.innerHTML = `We’ve opened it in our Teemill store. <a href="${esc(url)}" target="_blank" rel="noopener">Open it again</a>`;
     } catch (err) {
       console.error(err);
       if (tab) tab.close();
       note.classList.add('bad');
-      note.textContent = err.colour ? `Sorry, we can’t get this in ${err.colour.toLowerCase()} at the moment. Please choose another colour.`
-        : 'Sorry, that didn’t go through and nothing has been ordered. Please try again in a moment.';
+      note.textContent = err.colour ? `Sorry, we can’t get this in ${err.colour.toLowerCase()} at the moment. Could you try another one?`
+        : 'Sorry, that didn’t work, and nothing’s been ordered. Please try again in a minute.';
     }
     btn.disabled = false; btn.textContent = text;
   }
@@ -113,7 +113,7 @@
   let wearing = 'mix';
   const kinds = [...new Set(garments.map(g => g.type))];
   $('#wear').innerHTML = `<div class="chips" role="radiogroup" aria-label="Show the designs on">${['mix', ...kinds].map(k =>
-    `<label><input type="radio" name="wear" value="${esc(k)}"${k === 'mix' ? ' checked' : ''}><span>${k === 'mix' ? 'As styled' : esc(k)}</span></label>`).join('')}</div>`;
+    `<label><input type="radio" name="wear" value="${esc(k)}"${k === 'mix' ? ' checked' : ''}><span>${k === 'mix' ? 'Our picks' : esc(k)}</span></label>`).join('')}</div>`;
   function drawGrid() {
     $('#new-grid').innerHTML = cfg.designs.map((d, i) => {
       const options = garmentsFor(d).filter(g => g.type === wearing);
@@ -167,7 +167,7 @@
       ${o.products.length > 1 ? chips('p-cut', 'Cut', o.products.map(x => ({ value: x.slug, text: x.cut })), p.slug) : ''}
       ${swatches('p-colour', p.colours, c.name)}${chips('p-size', 'Size', sizes, state.size)}
       <a class="btn" href="${esc(url.href)}" target="_blank" rel="noopener">${state.size ? `Buy size ${esc(sizes.find(s => s.value === state.size).text)}, £${p.price}` : `Buy it, £${p.price}`}</a>
-      <p class="buy-note">Add it to your bag and check out on our Teemill store.</p><p class="spec">${esc(p.spec)}</p>`);
+      <p class="buy-note">You’ll add it to your bag and pay on our Teemill store.</p><p class="spec">${esc(p.spec)}</p>`);
   }
   async function openOriginal(i) {
     const o = originals[i], p = o.products[0];
