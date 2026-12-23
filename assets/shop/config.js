@@ -1,4 +1,8 @@
 // Shop settings. This is the file to edit.
+(() => {
+// Inks.
+const CREAM = '#f6e7d3', GOLD = '#c9a27a', BURGUNDY = '#7b1e2b', PLUM = '#5e1622', TERRACOTTA = '#c4482f', NAVY = '#1d2f4a';
+
 window.PUMPCHIC_SHOP = {
   // Your Teemill "Public Safe Key" (Teemill: Settings > API Settings). Teemill designs this key
   // to be visible in a web page. Never put the private key here.
@@ -12,23 +16,26 @@ window.PUMPCHIC_SHOP = {
   prices: { 'Tee': 20, 'Boxy tee': 22, 'Hoodie': 42, 'Sweatshirt': 36, 'Long sleeve': 25, 'Vest': 20, 'Kids’ tee': 16, 'Tote bag': 14, 'Mug': 12 },
 
   // The new designs. Artwork is in assets/shop/art/ and drawn by tools/shop/designs.js.
-  //   ratio: width / height of the artwork.   scale, top: size and drop within the print area.
-  //   accents: ink colours that must stand out, so clashing garment colours are left out.
-  //            A pair means [on pale garments, on dark garments].
-  //   show: the garment and colours it is first shown on.
+  //   ratio: width / height of the artwork.   scale: its width as a share of the print area.
+  //   on: the cloth colours it is offered in, and the ink used on each. A colour left out isn't offered.
+  //       Maison has its own colours, so it takes 'dark' or 'light', the version of its signature.
+  //   show: the garment and colour it is first shown on.
   designs: [
-    { id: 'fan-club', name: 'Fan Club', line: 'For the heat pump’s most devoted followers.', ratio: 1, accents: ['#ff4d4d'], show: ['RNA7', 'Black'] },
-    { id: 'side-return', name: 'The Side Return', line: 'A holiday poster for the narrow bit beside the house.', ratio: 0.8, scale: 0.9, single: true, show: ['RNA4', 'Navy Blue'] },
-    { id: 'thirty-five', name: '35° is the new 70°', line: 'Low flow temperatures are in this season.', ratio: 0.971, accents: ['#ff4d4d'], show: ['RNB14', 'White'] },
-    { id: 'compressor', name: 'Compressor', line: 'The Low Flow World Tour. Mostly sold out.', ratio: 0.813, accents: ['#ff4d4d'], show: ['RNA1', 'Black'] },
-    { id: 'its-flue', name: 'It’s Flue', line: 'How to let your boiler down gently.', ratio: 1.22, accents: ['#ff5fa2'], show: ['RNB18', 'Navy Blue'] },
-    { id: 'three-for-one', name: 'Three for One', line: 'One unit of electricity in, about three of heat out.', ratio: 0.885, accents: ['#ff4d4d'], show: ['RNT1', 'Natural'] },
-    { id: 'little-pump', name: 'Small but Warm', line: 'It has a hat. It is very pleased to see you.', ratio: 0.971, show: ['RNC1', 'Mustard'] },
-    { id: 'the-loop', name: 'The Loop', line: 'The refrigeration cycle, with good service on all lines.', ratio: 1, accents: ['#ff4d4d', ['#2292bd', '#7cc6de']], show: ['RNA26', 'White'] },
-    { id: 'hum', name: 'Hum', line: 'It’s quieter than you think.', ratio: 2.5, scale: 0.92, top: 0.06, accents: ['#ff4d4d'], show: ['RNB27', 'White'] },
-    { id: 'defrost', name: 'Defrost Cycle', line: 'Back to full output in a few minutes.', ratio: 1.163, accents: [['#2292bd', '#7cc6de']], show: ['RNK25', 'White'] },
+    { id: 'rosace', name: 'Rosace', line: 'A fan, drawn in fifty-four fine lines.', ratio: 1000 / 1100, scale: 0.88, show: ['RNB14', 'Cherry'],
+      on: { 'Cherry': CREAM, 'Black': GOLD, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Rust': CREAM, 'Khaki': CREAM, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Pink': BURGUNDY, 'Mauve': PLUM } },
+    { id: 'chaleur', name: 'Chaleur', line: 'Radiator columns, loosening into warm air.', ratio: 1000 / 1330, scale: 0.8, show: ['RNB27', 'White'],
+      on: { 'White': TERRACOTTA, 'Natural': TERRACOTTA, 'Pink': TERRACOTTA, 'Rust': CREAM, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'Mustard': BURGUNDY, 'Sky Blue': NAVY } },
+    { id: 'maison', name: 'Maison', line: 'A terracotta courtyard at the end of the afternoon.', ratio: 1000 / 1340, scale: 0.82, show: ['RNA1', 'White'],
+      on: { 'White': 'dark', 'Natural': 'dark', 'Sky Blue': 'dark', 'Navy Blue': 'light', 'Navy': 'light', 'Denim Blue': 'light', 'Black': 'light' } },
+    { id: 'glorious-warmth', name: 'Glorious Warmth', line: 'The feeling of coming home.', ratio: 1000 / 610, scale: 0.72, show: ['RNA4', 'Navy Blue'],
+      on: { 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'Rust': CREAM, 'Cherry': CREAM, 'Pink': BURGUNDY, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Mustard': BURGUNDY, 'Mauve': PLUM, 'Sand': PLUM } },
+    { id: 'trente-cinq', name: '35°', line: 'A gentle flow temperature.', ratio: 1000 / 850, scale: 0.5, show: ['RNA7', 'Black'],
+      on: { 'Black': CREAM, 'Pink': BURGUNDY, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Cherry': CREAM, 'Khaki': CREAM, 'Sky Blue': NAVY, 'Mauve': PLUM, 'Light Heather': NAVY, 'Athletic Grey': NAVY } },
+    { id: 'pompe-a-chaleur', name: 'Pompe à Chaleur', line: 'Heat pump, in French.', ratio: 1000 / 190, scale: 0.8, show: ['RNB18', 'Mauve'],
+      on: { 'Mauve': PLUM, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'White': NAVY, 'Natural': NAVY, 'Pink': BURGUNDY, 'Sky Blue': NAVY, 'Light Heather': NAVY, 'Khaki': CREAM, 'Brown': CREAM, 'Sand': PLUM } },
   ],
 
-  // The clothes on the washing line at the top: design, garment, colour.
-  line: [['side-return', 'RNA4', 'Navy Blue'], ['thirty-five', 'RNB14', 'White'], ['fan-club', 'RNA7', 'Black'], ['little-pump', 'RNC1', 'Mustard'], ['compressor', 'RNA1', 'Black'], ['three-for-one', 'RNT1', 'Natural']],
+  // How far down the print area the artwork starts, by garment. Some necklines sit lower than others.
+  drop: { RNB14: 0.12, RNB22: 0.12, RNB18: 0.09, RNA4: 0.07, RNA1: 0.05, RNA26: 0.05, RNB3: 0.03, RNC1: 0.03 },
 };
+})();

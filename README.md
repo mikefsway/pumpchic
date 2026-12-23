@@ -14,11 +14,11 @@ The pump:chic website (pumpchic.com): test drive a heat pump. Plain static HTML,
 
 **Sales of the new designs** use the Teemill *Public Safe Key* (Teemill: Settings, API Settings) set as `publicKey` in `assets/shop/config.js`. It is meant to be visible in a web page. The private key must never go in this repository. Without the key the new designs show "On sale soon"; the original shirts can be bought either way.
 
-- **Prices and designs:** edit `assets/shop/config.js`.
-- **New designs and make-your-own:** the browser sends the print file to Teemill's [custom product endpoint](https://teemill.com/api-docs/create-custom-product/), which replies with a page where the buyer picks a size and checks out.
+- **Prices, designs and colours:** edit `assets/shop/config.js`. Each design lists the cloth colours it is offered in and the ink used on each.
+- **New designs:** the browser sends the print file to Teemill's [custom product endpoint](https://teemill.com/api-docs/create-custom-product/), which replies with a page where the buyer picks a size and checks out.
 - **Original shirts:** these link to their pages on pumpchic.teemill.com with the colour and size already chosen. Sizes are checked against live stock.
 - **After adding or repricing a shirt in Teemill:** run `python3 tools/shop/sync-teemill.py` (needs Pillow) and commit the result.
-- **To change the artwork:** edit `tools/shop/designs.js`, then follow the notes at the top of `tools/shop/build-art.js`. Fonts used are all open licence.
+- **To change the artwork:** edit `tools/shop/designs.js` (most designs are one ink, saved as a black shape that the shop colours), then follow the notes at the top of `tools/shop/build-art.js`. Fonts used are all open licence.
 - Calls go to `pumpchic.teemill.com`, not `teemill.com`, because Teemill only lets other websites call it from the store's own address. That was checked from `https://www.pumpchic.com`; buying won't work from a local copy or a github.io preview.
 
 ## Pointing pumpchic.com here
