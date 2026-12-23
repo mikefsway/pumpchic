@@ -29,7 +29,7 @@ The pump:chic website (pumpchic.com): test drive a heat pump. Plain static HTML,
 - **New designs:** the browser sends the print file to Teemill's [custom product endpoint](https://teemill.com/api-docs/create-custom-product/), which replies with a page where the buyer picks a size and checks out.
 - **Original shirts:** these link to their pages on pumpchic.teemill.com with the colour and size already chosen. Sizes are checked against live stock.
 - **After adding or repricing a shirt in Teemill:** run `python3 tools/shop/sync-teemill.py` (needs Pillow) and commit the result.
-- **To change the artwork:** edit `tools/shop/designs.js` (most designs are one ink, saved as a black shape that the shop colours), then follow the notes at the top of `tools/shop/build-art.js`. Fonts used are all open licence.
+- **To change the artwork:** edit `tools/shop/designs.js` (most designs are one ink, saved as a black shape that the shop colours), then follow the notes at the top of `tools/shop/build-art.js`. Then run `tools/shop/build-mugs.js`, which redraws the mug pictures. Mugs are printed with the design on both sides. Fonts used are all open licence.
 - Calls go to `pumpchic.teemill.com`, the store's own address. Buying has been tested from `https://www.pumpchic.com`.
 
 ## Pointing pumpchic.com here
