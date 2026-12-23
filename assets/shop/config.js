@@ -13,7 +13,7 @@ window.PUMPCHIC_SHOP = {
   store: 'https://pumpchic.teemill.com',
 
   // Retail prices in pounds for the new designs, by garment. The original shirts keep the prices set in Teemill.
-  prices: { 'Tee': 20, 'Boxy tee': 22, 'Hoodie': 42, 'Sweatshirt': 36, 'Long sleeve': 25, 'Vest': 20, 'Kids’ tee': 16, 'Tote bag': 14, 'Mug': 12 },
+  prices: { 'Tee': 20, 'Boxy tee': 22, 'Hoodie': 36, 'Sweatshirt': 36, 'Long sleeve': 25, 'Vest': 20, 'Kids’ tee': 16, 'Tote bag': 14, 'Mug': 12 },
 
   // The new designs. Artwork is in assets/shop/art/ and drawn by tools/shop/designs.js.
   //   ratio: width / height of the artwork.   scale: its width as a share of the print area.

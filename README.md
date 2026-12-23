@@ -14,13 +14,23 @@ The pump:chic website (pumpchic.com): test drive a heat pump. Plain static HTML,
 
 **Sales of the new designs** use the Teemill *Public Safe Key* (Teemill: Settings, API Settings) set as `publicKey` in `assets/shop/config.js`. It is meant to be visible in a web page. The private key must never go in this repository. Without the key the new designs show "On sale soon"; the original shirts can be bought either way.
 
-- **Prices, designs and colours:** edit `assets/shop/config.js`. Each design lists the cloth colours it is offered in and the ink used on each.
+### Running it day to day
+
+- **Change a price:** open `assets/shop/config.js` on GitHub, click the pencil, change the number next to the garment in `prices`, and commit. The site updates within a few minutes. Original shirts keep the prices set in Teemill.
+- **Stop selling a design:** delete its two lines from `designs` in the same file.
+- **Orders, refunds, customer emails and payouts:** all in Teemill. The site holds no orders or customer details.
+- **Extra products in Teemill:** each time someone presses "Buy it", Teemill makes a product for that design, garment and colour. They aren't in the store's sitemap. Old ones can be deleted, but leave recent ones in case a buyer still has one in their basket.
+- **When Teemill issues a new Studio Catalogue:** update the garment and colour list, as below.
+
+### How it is put together
+
+- **Designs and colours:** edit `assets/shop/config.js`. Each design lists the cloth colours it is offered in and the ink used on each.
 - **Garments and cloth colours on sale:** the `GARMENTS` list in `tools/shop/sync-teemill.py`, taken from Teemill's Studio Catalogue. Update it when Teemill issues a new one, because Teemill's own data still includes colours it no longer makes and it prints those on white. The shop also checks the colour before sending anyone to buy.
 - **New designs:** the browser sends the print file to Teemill's [custom product endpoint](https://teemill.com/api-docs/create-custom-product/), which replies with a page where the buyer picks a size and checks out.
 - **Original shirts:** these link to their pages on pumpchic.teemill.com with the colour and size already chosen. Sizes are checked against live stock.
 - **After adding or repricing a shirt in Teemill:** run `python3 tools/shop/sync-teemill.py` (needs Pillow) and commit the result.
 - **To change the artwork:** edit `tools/shop/designs.js` (most designs are one ink, saved as a black shape that the shop colours), then follow the notes at the top of `tools/shop/build-art.js`. Fonts used are all open licence.
-- Calls go to `pumpchic.teemill.com`, not `teemill.com`, because Teemill only lets other websites call it from the store's own address. That was checked from `https://www.pumpchic.com`; buying won't work from a local copy or a github.io preview.
+- Calls go to `pumpchic.teemill.com`, the store's own address. Buying has been tested from `https://www.pumpchic.com`.
 
 ## Pointing pumpchic.com here
 
