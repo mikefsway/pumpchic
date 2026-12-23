@@ -10,13 +10,24 @@ STORE = "https://pumpchic.teemill.com"
 DIVISION = "215129"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../assets/shop")
 
-# Garments offered for the new designs, in menu order: Teemill item code, type, cut.
+# Garments offered for the new designs, in menu order: Teemill item code, type, cut, colours.
+# The colours are the ones a free Teemill account can sell and that aren't being discontinued,
+# from the Studio Catalogue of 21 December 2026. They are listed here because Teemill's own data
+# (the address in garments() below) includes colours it no longer makes, and it prints those on white.
 GARMENTS = [
-    ("RNA1", "Tee", "Men’s"), ("RNB14", "Tee", "Women’s"), ("RNB27", "Boxy tee", ""),
-    ("RNA7", "Hoodie", "Men’s"), ("RNB13", "Hoodie", "Women’s"),
-    ("RNA4", "Sweatshirt", "Men’s"), ("RNB18", "Sweatshirt", "Women’s"),
-    ("RNA26", "Long sleeve", "Men’s"), ("RNB22", "Long sleeve", "Women’s"),
-    ("RNB3", "Vest", ""), ("RNC1", "Kids’ tee", ""), ("RNT1", "Tote bag", ""), ("RNK25", "Mug", ""),
+    ("RNA1", "Tee", "Men’s", "Athletic Grey, Navy Blue, Black, White, Mustard, Red, Dark Grey"),
+    ("RNB14", "Tee", "Women’s", "White, Black, Navy Blue, Stone Blue, Mauve, Mustard, Khaki, Pink, Athletic Grey"),
+    ("RNB27", "Boxy tee", "", "White, Stone Blue, Black"),
+    ("RNA7", "Hoodie", "Men’s", "Light Heather, Black"),
+    ("RNB33", "Hoodie", "Women’s", "Black"),
+    ("RNA4", "Sweatshirt", "Men’s", "Navy Blue, Light Heather, Black, Khaki"),
+    ("RNB18", "Sweatshirt", "Women’s", "Light Heather, Black"),
+    ("RNA26", "Long sleeve", "Men’s", "Athletic Grey, Navy Blue, White, Black, Denim Blue"),
+    ("RNB22", "Long sleeve", "Women’s", "Navy Blue, White, Black"),
+    ("RNB3", "Vest", "", "Black, White"),
+    ("RNC1", "Kids’ tee", "", "Mauve, Pink, Mustard, Denim Blue, Black, White, Bright Blue"),
+    ("RNT1", "Tote bag", "", "Natural, White, Black"),
+    ("RNK25", "Mug", "", "White"),
 ]
 # Shirts that share a design are shown as one, with a choice of cut.
 FAMILIES = [
@@ -62,11 +73,11 @@ def slug(s):
 def garments(pool):
     blanks = {p["item_code"]: p for p in get_json("https://teemill.com/omnis/v3/product/options")["data"]}
     out = []
-    for code, kind, cut in GARMENTS:
+    for code, kind, cut, sold in GARMENTS:
         if code not in blanks:
             print("no longer offered by Teemill:", code)
             continue
-        cols = blanks[code]["colours"]
+        cols = {c: blanks[code]["colours"][c] for c in sold.split(", ") if c in blanks[code]["colours"]}
         got = list(pool.map(lambda c: save_image(cols[c], f"blanks/{code}-{slug(c)}.webp"), cols))
         colours = [{"name": c, "img": g[0], "hex": fabric(g[1])} for c, g in zip(cols, got) if g]
         size = next(g[1].size for g in got if g)

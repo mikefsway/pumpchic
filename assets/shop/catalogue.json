@@ -49,11 +49,6 @@
      "name": "Dark Grey",
      "img": "blanks/RNA1-dark-grey.webp",
      "hex": "#414a44"
-    },
-    {
-     "name": "Bright Blue",
-     "img": "blanks/RNA1-bright-blue.webp",
-     "hex": "#2878c8"
     }
    ]
   },
@@ -88,16 +83,6 @@
      "hex": "#1d2231"
     },
     {
-     "name": "Pastel Green",
-     "img": "blanks/RNB14-pastel-green.webp",
-     "hex": "#e4f4da"
-    },
-    {
-     "name": "Sky Blue",
-     "img": "blanks/RNB14-sky-blue.webp",
-     "hex": "#d2e2ec"
-    },
-    {
      "name": "Stone Blue",
      "img": "blanks/RNB14-stone-blue.webp",
      "hex": "#758b96"
@@ -106,11 +91,6 @@
      "name": "Mauve",
      "img": "blanks/RNB14-mauve.webp",
      "hex": "#bc9aa1"
-    },
-    {
-     "name": "Cherry",
-     "img": "blanks/RNB14-cherry.webp",
-     "hex": "#9b253a"
     },
     {
      "name": "Mustard",
@@ -160,29 +140,9 @@
      "hex": "#748c98"
     },
     {
-     "name": "Pastel Tie Dye",
-     "img": "blanks/RNB27-pastel-tie-dye.webp",
-     "hex": "#c4ecf0"
-    },
-    {
      "name": "Black",
      "img": "blanks/RNB27-black.webp",
      "hex": "#1a1a1a"
-    },
-    {
-     "name": "Athletic Grey",
-     "img": "blanks/RNB27-athletic-grey.webp",
-     "hex": "#b5b5b5"
-    },
-    {
-     "name": "Pastel Green",
-     "img": "blanks/RNB27-pastel-green.webp",
-     "hex": "#e4f4da"
-    },
-    {
-     "name": "Sky Blue",
-     "img": "blanks/RNB27-sky-blue.webp",
-     "hex": "#d3e3ee"
     }
    ]
   },
@@ -207,71 +167,31 @@
      "hex": "#adadad"
     },
     {
-     "name": "Navy",
-     "img": "blanks/RNA7-navy.webp",
-     "hex": "#2e3f4b"
-    },
-    {
      "name": "Black",
      "img": "blanks/RNA7-black.webp",
      "hex": "#171717"
-    },
-    {
-     "name": "Stone Blue",
-     "img": "blanks/RNA7-stone-blue.webp",
-     "hex": "#728893"
-    },
-    {
-     "name": "Rust",
-     "img": "blanks/RNA7-rust.webp",
-     "hex": "#b14a3a"
-    },
-    {
-     "name": "White",
-     "img": "blanks/RNA7-white.webp",
-     "hex": "#e9eaea"
     }
    ]
   },
   {
-   "code": "RNB13",
+   "code": "RNB33",
    "type": "Hoodie",
    "cut": "Women’s",
    "size": [
     720,
-    758
+    720
    ],
    "area": {
-    "x": 0.33541829554339325,
-    "y": 0.3150074294205052,
-    "w": 0.3295543393275997,
-    "h": 0.41419019316493316
+    "x": 0.344800625488663,
+    "y": 0.29309063893016346,
+    "w": 0.3127443315089914,
+    "h": 0.39301634472511143
    },
    "colours": [
     {
-     "name": "Navy Blue",
-     "img": "blanks/RNB13-navy-blue.webp",
-     "hex": "#2e3c47"
-    },
-    {
-     "name": "Stone Blue",
-     "img": "blanks/RNB13-stone-blue.webp",
-     "hex": "#778b96"
-    },
-    {
-     "name": "Mauve",
-     "img": "blanks/RNB13-mauve.webp",
-     "hex": "#bc9ba4"
-    },
-    {
      "name": "Black",
-     "img": "blanks/RNB13-black.webp",
+     "img": "blanks/RNB33-black.webp",
      "hex": "#1a1a1a"
-    },
-    {
-     "name": "Light Heather",
-     "img": "blanks/RNB13-light-heather.webp",
-     "hex": "#a1a3a4"
     }
    ]
   },
@@ -306,24 +226,9 @@
      "hex": "#181818"
     },
     {
-     "name": "Sand",
-     "img": "blanks/RNA4-sand.webp",
-     "hex": "#be9d78"
-    },
-    {
-     "name": "Brown",
-     "img": "blanks/RNA4-brown.webp",
-     "hex": "#906329"
-    },
-    {
      "name": "Khaki",
      "img": "blanks/RNA4-khaki.webp",
      "hex": "#637347"
-    },
-    {
-     "name": "White",
-     "img": "blanks/RNA4-white.webp",
-     "hex": "#f3f3f3"
     }
    ]
   },
@@ -333,7 +238,7 @@
    "cut": "Women’s",
    "size": [
     720,
-    758
+    720
    ],
    "area": {
     "x": 0.35731039874902265,
@@ -342,21 +247,6 @@
     "h": 0.3584695393759287
    },
    "colours": [
-    {
-     "name": "Mauve",
-     "img": "blanks/RNB18-mauve.webp",
-     "hex": "#c0a1a7"
-    },
-    {
-     "name": "Navy Blue",
-     "img": "blanks/RNB18-navy-blue.webp",
-     "hex": "#2d3f4d"
-    },
-    {
-     "name": "White",
-     "img": "blanks/RNB18-white.webp",
-     "hex": "#f3f3f3"
-    },
     {
      "name": "Light Heather",
      "img": "blanks/RNB18-light-heather.webp",
@@ -417,7 +307,7 @@
    "cut": "Women’s",
    "size": [
     720,
-    758
+    720
    ],
    "area": {
     "x": 0.3299452697419859,
@@ -427,16 +317,6 @@
    },
    "colours": [
     {
-     "name": "Stone Blue",
-     "img": "blanks/RNB22-stone-blue.webp",
-     "hex": "#778b96"
-    },
-    {
-     "name": "Rust",
-     "img": "blanks/RNB22-rust.webp",
-     "hex": "#b14a3a"
-    },
-    {
      "name": "Navy Blue",
      "img": "blanks/RNB22-navy-blue.webp",
      "hex": "#1c2232"
@@ -445,11 +325,6 @@
      "name": "White",
      "img": "blanks/RNB22-white.webp",
      "hex": "#f5f5f5"
-    },
-    {
-     "name": "Khaki",
-     "img": "blanks/RNB22-khaki.webp",
-     "hex": "#617143"
     },
     {
      "name": "Black",

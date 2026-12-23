@@ -15,6 +15,7 @@ The pump:chic website (pumpchic.com): test drive a heat pump. Plain static HTML,
 **Sales of the new designs** use the Teemill *Public Safe Key* (Teemill: Settings, API Settings) set as `publicKey` in `assets/shop/config.js`. It is meant to be visible in a web page. The private key must never go in this repository. Without the key the new designs show "On sale soon"; the original shirts can be bought either way.
 
 - **Prices, designs and colours:** edit `assets/shop/config.js`. Each design lists the cloth colours it is offered in and the ink used on each.
+- **Garments and cloth colours on sale:** the `GARMENTS` list in `tools/shop/sync-teemill.py`, taken from Teemill's Studio Catalogue. Update it when Teemill issues a new one, because Teemill's own data still includes colours it no longer makes and it prints those on white. The shop also checks the colour before sending anyone to buy.
 - **New designs:** the browser sends the print file to Teemill's [custom product endpoint](https://teemill.com/api-docs/create-custom-product/), which replies with a page where the buyer picks a size and checks out.
 - **Original shirts:** these link to their pages on pumpchic.teemill.com with the colour and size already chosen. Sizes are checked against live stock.
 - **After adding or repricing a shirt in Teemill:** run `python3 tools/shop/sync-teemill.py` (needs Pillow) and commit the result.
