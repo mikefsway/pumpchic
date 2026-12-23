@@ -21,17 +21,17 @@ window.PUMPCHIC_SHOP = {
   //       Maison has its own colours, so it takes 'dark' or 'light', the version of its signature.
   //   show: the garment and colour it is first shown on.
   designs: [
-    { id: 'rosace', name: 'Rosace', line: 'A fan, drawn in fifty-four fine lines.', ratio: 1000 / 1100, scale: 0.88, show: ['RNB14', 'Black'],
+    { id: 'rosace', name: 'Rosace', line: 'Based on the fan on the front of a heat pump.', ratio: 1000 / 1100, scale: 0.88, show: ['RNB14', 'Black'],
       on: { 'Black': GOLD, 'Navy Blue': CREAM, 'Denim Blue': CREAM, 'Khaki': CREAM, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Pink': BURGUNDY, 'Mauve': PLUM } },
-    { id: 'chaleur', name: 'Chaleur', line: 'Radiator columns, loosening into warm air.', ratio: 1000 / 1330, scale: 0.8, show: ['RNB27', 'White'],
+    { id: 'chaleur', name: 'Chaleur', line: 'Heat coming off a radiator.', ratio: 1000 / 1330, scale: 0.8, show: ['RNB27', 'White'],
       on: { 'White': TERRACOTTA, 'Natural': TERRACOTTA, 'Pink': TERRACOTTA, 'Navy Blue': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'Mustard': BURGUNDY } },
-    { id: 'maison', name: 'Maison', line: 'A terracotta courtyard at the end of the afternoon.', ratio: 1000 / 1340, scale: 0.82, show: ['RNA1', 'White'],
+    { id: 'maison', name: 'Maison', line: 'A house in the sun with its heat pump outside.', ratio: 1000 / 1340, scale: 0.82, show: ['RNA1', 'White'],
       on: { 'White': 'dark', 'Natural': 'dark', 'Navy Blue': 'light', 'Denim Blue': 'light', 'Black': 'light' } },
-    { id: 'glorious-warmth', name: 'Glorious Warmth', line: 'The feeling of coming home.', ratio: 1000 / 610, scale: 0.72, show: ['RNA4', 'Navy Blue'],
+    { id: 'glorious-warmth', name: 'Glorious Warmth', line: 'What you get from a heat pump.', ratio: 1000 / 610, scale: 0.72, show: ['RNA4', 'Navy Blue'],
       on: { 'Navy Blue': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'Pink': BURGUNDY, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Mustard': BURGUNDY, 'Mauve': PLUM } },
-    { id: 'trente-cinq', name: '35°', line: 'A gentle flow temperature.', ratio: 1000 / 850, scale: 0.5, show: ['RNA7', 'Black'],
+    { id: 'trente-cinq', name: '35°', line: 'The flow temperature to aim for, if your radiators are up to it.', ratio: 1000 / 850, scale: 0.5, show: ['RNA7', 'Black'],
       on: { 'Black': CREAM, 'Pink': BURGUNDY, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Navy Blue': CREAM, 'Denim Blue': CREAM, 'Khaki': CREAM, 'Mauve': PLUM, 'Light Heather': NAVY, 'Athletic Grey': NAVY } },
-    { id: 'pompe-a-chaleur', name: 'Pompe à Chaleur', line: 'Heat pump, in French.', ratio: 1000 / 190, scale: 0.8, show: ['RNB14', 'Mauve'],
+    { id: 'pompe-a-chaleur', name: 'Pompe à Chaleur', line: 'French for heat pump.', ratio: 1000 / 190, scale: 0.8, show: ['RNB14', 'Mauve'],
       on: { 'Mauve': PLUM, 'Navy Blue': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'White': NAVY, 'Natural': NAVY, 'Pink': BURGUNDY, 'Light Heather': NAVY, 'Khaki': CREAM } },
   ],
 
