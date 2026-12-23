@@ -73,14 +73,17 @@
 
   const made = new Map(); // links already created on this visit, so a second click doesn't make a second product
   async function createProduct({ key, name, description, g, c, print }) {
-    if (made.has(key)) return made.get(key);
+    const unavailable = () => Object.assign(new Error('Teemill can’t make this in ' + c.name), { colour: c.name });
+    if (made.has(key)) { if (made.get(key)) return made.get(key); throw unavailable(); }
     const res = await fetch(cfg.store + '/omnis/v3/product/create', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + cfg.publicKey },
       body: JSON.stringify({ image_url: await print(), item_code: g.code, name, description, colours: c.name, price: cfg.prices[g.type], cross_sell: false }),
     });
     if (!res.ok) throw new Error('Teemill answered ' + res.status);
-    const url = new URL((await res.json()).url);
+    const product = await res.json(), url = new URL(product.url);
+    // Teemill lists some colours it no longer makes, and swaps in white without saying so.
+    if (!product.colours || !product.colours[c.name]) { made.set(key, null); throw unavailable(); }
     if (url.protocol !== 'https:' || !/(^|\.)teemill\.com$/.test(url.hostname)) throw new Error('Unexpected product link');
     made.set(key, url.href);
     return url.href;
@@ -100,7 +103,8 @@
       console.error(err);
       if (tab) tab.close();
       note.classList.add('bad');
-      note.textContent = 'Sorry, that didn’t go through and nothing has been ordered. Please try again in a moment.';
+      note.textContent = err.colour ? `Sorry, we can’t get this in ${err.colour.toLowerCase()} at the moment. Please choose another colour.`
+        : 'Sorry, that didn’t go through and nothing has been ordered. Please try again in a moment.';
     }
     btn.disabled = false; btn.textContent = text;
   }

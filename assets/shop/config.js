@@ -18,19 +18,20 @@ window.PUMPCHIC_SHOP = {
   // The new designs. Artwork is in assets/shop/art/ and drawn by tools/shop/designs.js.
   //   ratio: width / height of the artwork.   scale: its width as a share of the print area.
   //   on: the cloth colours it is offered in, and the ink used on each. A colour left out isn't offered.
+  //       (Teemill lists Cherry for the women's tee, but makes it in white. Tested December 2026.)
   //       Maison has its own colours, so it takes 'dark' or 'light', the version of its signature.
   //   show: the garment and colour it is first shown on.
   designs: [
-    { id: 'rosace', name: 'Rosace', line: 'A fan, drawn in fifty-four fine lines.', ratio: 1000 / 1100, scale: 0.88, show: ['RNB14', 'Cherry'],
-      on: { 'Cherry': CREAM, 'Black': GOLD, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Rust': CREAM, 'Khaki': CREAM, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Pink': BURGUNDY, 'Mauve': PLUM } },
+    { id: 'rosace', name: 'Rosace', line: 'A fan, drawn in fifty-four fine lines.', ratio: 1000 / 1100, scale: 0.88, show: ['RNB14', 'Black'],
+      on: { 'Black': GOLD, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Rust': CREAM, 'Khaki': CREAM, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Pink': BURGUNDY, 'Mauve': PLUM } },
     { id: 'chaleur', name: 'Chaleur', line: 'Radiator columns, loosening into warm air.', ratio: 1000 / 1330, scale: 0.8, show: ['RNB27', 'White'],
       on: { 'White': TERRACOTTA, 'Natural': TERRACOTTA, 'Pink': TERRACOTTA, 'Rust': CREAM, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'Mustard': BURGUNDY, 'Sky Blue': NAVY } },
     { id: 'maison', name: 'Maison', line: 'A terracotta courtyard at the end of the afternoon.', ratio: 1000 / 1340, scale: 0.82, show: ['RNA1', 'White'],
       on: { 'White': 'dark', 'Natural': 'dark', 'Sky Blue': 'dark', 'Navy Blue': 'light', 'Navy': 'light', 'Denim Blue': 'light', 'Black': 'light' } },
     { id: 'glorious-warmth', name: 'Glorious Warmth', line: 'The feeling of coming home.', ratio: 1000 / 610, scale: 0.72, show: ['RNA4', 'Navy Blue'],
-      on: { 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'Rust': CREAM, 'Cherry': CREAM, 'Pink': BURGUNDY, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Mustard': BURGUNDY, 'Mauve': PLUM, 'Sand': PLUM } },
+      on: { 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'Rust': CREAM, 'Pink': BURGUNDY, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Mustard': BURGUNDY, 'Mauve': PLUM, 'Sand': PLUM } },
     { id: 'trente-cinq', name: '35°', line: 'A gentle flow temperature.', ratio: 1000 / 850, scale: 0.5, show: ['RNA7', 'Black'],
-      on: { 'Black': CREAM, 'Pink': BURGUNDY, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Cherry': CREAM, 'Khaki': CREAM, 'Sky Blue': NAVY, 'Mauve': PLUM, 'Light Heather': NAVY, 'Athletic Grey': NAVY } },
+      on: { 'Black': CREAM, 'Pink': BURGUNDY, 'White': BURGUNDY, 'Natural': BURGUNDY, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Khaki': CREAM, 'Sky Blue': NAVY, 'Mauve': PLUM, 'Light Heather': NAVY, 'Athletic Grey': NAVY } },
     { id: 'pompe-a-chaleur', name: 'Pompe à Chaleur', line: 'Heat pump, in French.', ratio: 1000 / 190, scale: 0.8, show: ['RNB18', 'Mauve'],
       on: { 'Mauve': PLUM, 'Navy Blue': CREAM, 'Navy': CREAM, 'Denim Blue': CREAM, 'Black': CREAM, 'White': NAVY, 'Natural': NAVY, 'Pink': BURGUNDY, 'Sky Blue': NAVY, 'Light Heather': NAVY, 'Khaki': CREAM, 'Brown': CREAM, 'Sand': PLUM } },
   ],
